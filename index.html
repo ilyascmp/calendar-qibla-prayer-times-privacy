@@ -1,15 +1,69 @@
-Privacy Policy for Afghan Calendar, Qibla, Prayer
-Effective Date: December 9, 2026
-1. Overview
-Afghan Calendar, Qibla, Prayer ("we," "our," or "the App") is an offline Afghan Shamsi/Qamari/Miladi calendar, Qibla compass, and Islamic prayer time utility. We respect your privacy and are committed to protecting it.
-2. No Data Collection or Transmission
-The App operates 100% offline on your device. We do not collect, store, transmit, sell, or share any personal information, usage analytics, or device identifiers with any external server or third party.
-3. Device Permissions Used
-• Optional Location (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION): Location permission is not required to use the App. All 34 provinces of Afghanistan are already built into the province dropdown list with pre-configured coordinates—if your province/city is in the list, you can simply select it without granting Location access. GPS permission is only requested if your city is not listed in the dropdown and you explicitly tap "GPS Location" to calculate Qibla direction and prayer times for your current coordinates. Your GPS coordinates remain strictly in your device's temporary memory and are never uploaded, saved to a server, or shared externally.
-• Notifications & Exact Alarms (POST_NOTIFICATIONS / SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM): Used strictly on-device to ring scheduled Adhan prayer alarms and personal calendar reminders you create.
-4. Local Storage
-Your language preference, Dark/Light theme choice, selected province, Adhan voice preference, and personal date reminders are saved exclusively in local storage (AsyncStorage) on your phone. Uninstalling the App permanently deletes all locally stored preferences and reminders.
-5. Children’s Privacy
-The App does not collect personal data from anyone, including children under the age of 13.
-6. Contact Us
-If you have any questions about this Privacy Policy, please contact us at: ilyas.cmp@gmail.com
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Afghan Calendar, Qibla, Prayer</title>
+  <style>
+    :root {
+      --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569;
+      --accent: #059669; --accent-soft: #ecfdf5; --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.65;
+    }
+    .container {
+      max-width: 760px; margin: 0 auto; background: var(--card);
+      border: 1px solid var(--border); border-radius: 16px; padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    .badge {
+      display: inline-block; background: var(--accent-soft); color: var(--accent);
+      font-weight: 700; font-size: 13px; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; line-height: 1.25; }
+    .date { color: var(--muted); font-size: 14px; margin: 0 0 24px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 18px; color: var(--accent); margin: 24px 0 8px; }
+    p, li { color: var(--muted); font-size: 15px; margin: 0 0 12px; }
+    ul { padding-left: 20px; margin: 0 0 12px; }
+    li { margin-bottom: 10px; }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">100% Offline &amp; Private</span>
+    <h1>Privacy Policy for Afghan Calendar, Qibla, Prayer</h1>
+    <p class="date"><strong>Effective Date:</strong> December 9, 2026</p>
+
+    <h2>1. Overview</h2>
+    <p><strong>Afghan Calendar, Qibla, Prayer</strong> is an offline Afghan Shamsi, Qamari, and Miladi calendar, Qibla compass, and prayer time utility.</p>
+
+    <h2>2. No Data Collection or Transmission</h2>
+    <p>The app operates 100% offline and does not collect, store, transmit, or share personal data or usage analytics with external servers.</p>
+
+    <h2>3. Device Permissions Used</h2>
+    <ul>
+      <li><strong>Location:</strong> Optional; 34 Afghan provinces are pre-loaded. GPS is only used if you manually select GPS coordinates, which stay strictly in local memory.</li>
+      <li><strong>Notifications &amp; Alarms:</strong> Used strictly on-device for Adhan prayer alarms and personal reminders.</li>
+    </ul>
+
+    <h2>4. Local Storage</h2>
+    <p>Preferences and settings are stored locally on your device via <code>AsyncStorage</code> and are permanently deleted upon uninstallation.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>No personal data is collected from anyone, including children under 13.</p>
+
+    <h2>6. Contact Us</h2>
+    <p>Questions? Contact us at: <a href="mailto:ilyas.cmp@gmail.com">ilyas.cmp@gmail.com</a></p>
+
+    <div class="footer">&copy; 2026 Afghan Calendar, Qibla, Prayer. All rights reserved.</div>
+  </main>
+</body>
+</html>
